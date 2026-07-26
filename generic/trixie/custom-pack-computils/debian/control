@@ -1,0 +1,13 @@
+Source: custom-pack-computils
+Section: admin
+Priority: optional
+Maintainer: Cédric Dufour <cedric.dufour@ced-network.net>
+Homepage: https://github.com/cedric-dufour/custom-conf
+Standards-Version: 4.7.2
+X-DH-Compat: 13
+
+Package: custom-pack-computils
+Architecture: all
+Depends: pbzip2, pigz, pixz, plzip
+Suggests: 7zip-rar, arc, arj, lz4, sharutils, unace, unalz, unrar, zstd
+Description: Custom Configuration Framework - Compression utilities (command line)

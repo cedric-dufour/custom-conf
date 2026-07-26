@@ -1,0 +1,5 @@
+custom-pack-computils (2026.07.26a) UNRELEASED; urgency=low
+
+  * Split from 'custom-pack-sysutils' package
+
+ -- Cédric Dufour <cedric.dufour@ced-network.net>  Sun, 26 Jul 2026 09:42:57 +0200

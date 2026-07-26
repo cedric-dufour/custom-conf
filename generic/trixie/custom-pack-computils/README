@@ -1,0 +1,6 @@
+Custom Configuration Framework (custom-conf)
+============================================
+Package: custom-pack-computils
+
+This meta-package installs (command line) compression utilities.
+
