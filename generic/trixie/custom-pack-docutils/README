@@ -1,0 +1,6 @@
+Custom Configuration Framework (custom-conf)
+============================================
+Package: custom-pack-docutils
+
+This meta-package installs (command line) document(ation) utilities.
+

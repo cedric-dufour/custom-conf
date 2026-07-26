@@ -1,0 +1,14 @@
+Source: custom-pack-docutils
+Section: admin
+Priority: optional
+Maintainer: Cédric Dufour <cedric.dufour@ced-network.net>
+Homepage: https://github.com/cedric-dufour/custom-conf
+Standards-Version: 4.7.2
+X-DH-Compat: 13
+
+Package: custom-pack-docutils
+Architecture: all
+Depends: psutils, tofrodos
+Suggests: asciidoc
+Description: Custom Configuration Framework - Document(ation) utilities (command line)
+
