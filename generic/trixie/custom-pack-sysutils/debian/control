@@ -4,9 +4,11 @@ Priority: optional
 Maintainer: Cédric Dufour <cedric.dufour@ced-network.net>
 Homepage: https://github.com/cedric-dufour/custom-conf
 Standards-Version: 4.7.2
+X-DH-Compat: 13
 
 Package: custom-pack-sysutils
 Architecture: all
-Depends: custom-pack-base, 7zip-rar, arc, arj, asciidoc, bat, bc, bsd-mailx, bmon, dc, dialog, bind9-dnsutils, gpg, hdparm, htop, iftop, lm-sensors, lshw, lsof, lz4, moreutils, msort, pbzip2, pigz, pixz, plzip, psutils, tofrodos, tree, sharutils, sudo, unace, unalz, uni2ascii, units, unrar, usbutils, wget, zstd
+Depends: custom-pack-base, bat, bc, bsd-mailx, bmon, dc, bind9-dnsutils, gpg, hdparm, htop, iftop, lm-sensors, lshw, lsof, moreutils, msort, mtr-tiny, time, tmux, tree, sudo, uni2ascii, units, usbutils, wget
+Suggests: custom-pack-computils, custom-pack-docutils
 Description: Custom Configuration Framework - System utilities (command line)
 

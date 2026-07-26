@@ -1,3 +1,13 @@
+custom-pack-sysutils (2026.07.26a) UNRELEASED; urgency=low
+
+  * Allow regular users to ping
+  * Added 'mtr-tiny', 'time' and 'tmux' to Depends
+  * Split Depends in separate meta-packages:
+    - 'custom-pack-computils': compression utilities
+    - 'custom-pack-docutils': document(ation) utilities
+
+ -- Cédric Dufour <cedric.dufour@ced-network.net>  Sun, 26 Jul 2026 09:42:57 +0200
+
 custom-pack-sysutils (2026.05.08a) UNRELEASED; urgency=low
 
   * Replace 'gnupg' (full suite) by 'gpg' (minimalistic install)
