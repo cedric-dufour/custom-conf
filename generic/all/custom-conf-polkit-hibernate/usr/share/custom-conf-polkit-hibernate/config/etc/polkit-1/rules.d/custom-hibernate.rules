@@ -6,9 +6,7 @@ polkit.addRule(function(action, subject) {
     (action.id == "org.freedesktop.upower.suspend" ||
      action.id == "org.freedesktop.login1.suspend" ||
      action.id == "org.freedesktop.login1.suspend-multiple-sessions") &&
-    (subject.active == true ||
-     subject.inactive == true) &&
-    subject.local == true
+    subject.local
   ) {
     return polkit.Result.YES;
   }
@@ -20,9 +18,7 @@ polkit.addRule(function(action, subject) {
     (action.id == "org.freedesktop.upower.hibernate" ||
      action.id == "org.freedesktop.login1.hibernate" ||
      action.id == "org.freedesktop.login1.hibernate-multiple-sessions") &&
-    (subject.active == true ||
-     subject.inactive == true) &&
-    subject.local == true
+    subject.local
   ) {
     return polkit.Result.YES;
   }

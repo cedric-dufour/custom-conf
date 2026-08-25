@@ -1,3 +1,9 @@
+custom-conf-polkit-hibernate (2026.08.25a) UNRELEASED; urgency=low
+
+  * FIX allow suspend/hibernate on lid close, even if session is locked
+
+ -- Cédric Dufour <cedric.dufour@ced-network.net>  Tue, 25 Aug 2026 17:51:49 +0200
+
 custom-conf-polkit-hibernate (2023.07.04a) UNRELEASED; urgency=low
 
   * Hail JavaScript rules!
