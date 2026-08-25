@@ -9,6 +9,6 @@ Package: custom-pack-libreoffice-de
 Architecture: all
 Conflicts: custom-pack-libreoffice7-de
 Replaces: custom-pack-libreoffice7-de
-Depends: libreoffice25.8-de, libreoffice25.8-dict-de, libobasis25.8-de, libobasis25.8-de-help
-Description: Custom Configuration Framework - LibreOffice 25.8, German language pack (original upstream packages)
+Depends: libreoffice26.2-de, libreoffice26.2-dict-de, libobasis26.2-de, libobasis26.2-de-help
+Description: Custom Configuration Framework - LibreOffice 26.2, German language pack (original upstream packages)
 
