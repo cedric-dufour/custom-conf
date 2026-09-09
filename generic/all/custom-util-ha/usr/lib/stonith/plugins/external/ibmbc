@@ -3,7 +3,7 @@
 
 ###############################################################################
 # External STONITH module for IBM BladeCenter (SNMPv3)
-# 2014.07.08 <http://cedric.dufour.name>
+# 2014.07.08 <http://cedric-dufour.ch>
 ###############################################################################
 
 # Command-line arguments

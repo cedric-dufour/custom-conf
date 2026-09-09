@@ -3,7 +3,7 @@
 
 ###############################################################################
 # External STONITH module for Raritan PDU (SNMPv3)
-# 2011.11.14 <http://cedric.dufour.name>
+# 2011.11.14 <http://cedric-dufour.ch>
 ###############################################################################
 
 # Command-line arguments

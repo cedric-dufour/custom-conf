@@ -3,7 +3,7 @@
 
 ###############################################################################
 # External STONITH module for APC PDU (SNMPv3)
-# 2011.11.15 <http://cedric.dufour.name>
+# 2011.11.15 <http://cedric-dufour.ch>
 ###############################################################################
 
 # Command-line arguments

@@ -3,7 +3,7 @@
 
 ###############################################################################
 # External STONITH module for IBM/Lenovo FlexSystem (SNMPv3)
-# 2017.02.17 <http://cedric.dufour.name>
+# 2017.02.17 <http://cedric-dufour.ch>
 ###############################################################################
 
 # Command-line arguments
