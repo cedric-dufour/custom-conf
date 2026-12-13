@@ -1,6 +1,11 @@
 Custom Configuration Framework (custom-conf)
 ============================================
 
+
+> THIS PROJECT HAS MOVED TO https://codeberg.org/cedric-dufour/custom-conf
+>
+> (and may vanish from GitHub with no further notice; please update your upstream URL)
+
 The Custom Configuration Framework (custom-conf) is a mean of applying
 configuration customizations by the way of Debian packaging.
 
